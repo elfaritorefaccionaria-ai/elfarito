@@ -52,7 +52,7 @@
   },
   {
    "codigo": "TDS-19-0038",
-   "nombre": "Camara 2.75 3.00 18 TR4 Montana",
+   "nombre": "Camara 2.75/3.00-18 TR4 Montana (rin 18)",
    "precio": 72.0,
    "existencia": 30.0,
    "foto": "imagenes/TDS-19-0038.jpg",
@@ -64,7 +64,7 @@
   },
   {
    "codigo": "TDS-19-10008",
-   "nombre": "Camara 2.75 3.00 17 TR4 Montana F15010249 90 90 17",
+   "nombre": "Camara 2.75/3.00-17 TR4 Montana (rin 17, llanta 90/90-17)",
    "precio": 72.0,
    "existencia": 30.0,
    "foto": "imagenes/TDS-19-10008.jpg",
